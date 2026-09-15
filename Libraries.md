@@ -58,6 +58,8 @@ namespace PomoDeEris.Libraries.Criptografia
 
 ```
 ## Login
+Usado para gerenciar o login do cliente.
+Os dados são guardados através de um json, salvo através de uma sesison
 
 
 
